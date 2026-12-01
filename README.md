@@ -72,3 +72,12 @@ requires independent validation before deployment.
 ChatGPT was used for coding assistance,
 methodological guidance, and report organization.
 Further details are documented in the notebook.
+## Dataset Source and Reference
+
+Cortez, P. (2008). Student Performance [Dataset].
+UCI Machine Learning Repository.
+
+DOI: https://doi.org/10.24432/C5TG7T
+
+Dataset file: student-mat.csv
+License: Creative Commons Attribution 4.0 (CC BY 4.0).
